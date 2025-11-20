@@ -1,0 +1,32 @@
+[
+    {
+        "_id": "6717c83274f009cc7c09e6f8",
+        "id": "2",
+        "position": {
+            "top": "87px",
+            "left": "406.859375px"
+        },
+        "imageUrl": "https://i.ibb.co.com/wKD9wb8/Boyner-Logo-removebg-preview.png",
+        "data": "\"good communicator\""
+    },
+    {
+        "_id": "6717c897d33d474849eaeb52",
+        "id": "3",
+        "position": {
+            "top": "83px",
+            "left": "403.859375px"
+        },
+        "imageUrl": "https://i.ibb.co.com/Zhdbs5q/images-removebg-preview.png",
+        "data": "\"good products\""
+    },
+    {
+        "_id": "6717c9f374f009cc7c09e6f9",
+        "id": "4",
+        "position": {
+            "top": "22px",
+            "left": "487.859375px"
+        },
+        "imageUrl": "https://i.ibb.co.com/QY8HQP3/Screenshot-2024-10-22-214810-removebg-preview.png",
+        "data": "."
+    }
+]

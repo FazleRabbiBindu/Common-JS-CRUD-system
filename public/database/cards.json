@@ -1,0 +1,26 @@
+[
+    {
+        "_id": "6747634421599061bf9e6eb9",
+        "pdfName": "Kid's Fashion",
+        "imagelink": "https://i.ibb.co/b2nHrn8/B-NSW-TCH-FLC-SSNL-TF-WR-FZ.webp",
+        "title": "Kid's Fashion",
+        "animation": null,
+        "fileLocation": "uploads/1732731716535-Kids templete FINAL TEMP.pdf"
+    },
+    {
+        "_id": "6747635521599061bf9e6eba",
+        "pdfName": "Men's Fashion",
+        "imagelink": "https://i.ibb.co/LZ8yN2s/portrait-814645-960-720.jpg",
+        "title": "Men's Fashion",
+        "animation": null,
+        "fileLocation": "uploads/1732731733650-MEN'S FINAL TEMP.pdf"
+    },
+    {
+        "_id": "6763f35721599061bf9e6ec3",
+        "pdfName": "Ladie's Fashion",
+        "imagelink": "https://i.ibb.co/Vm6nBWv/l-s1.jpg",
+        "title": "Ladie's Fashion",
+        "animation": null,
+        "fileLocation": "uploads/1734603607461-Women's Final Temp.pdf"
+    }
+]
